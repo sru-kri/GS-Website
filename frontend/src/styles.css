@@ -1413,3 +1413,397 @@ a {
     padding: 70px 7%;
   }
 }
+
+/* VISION PAGE */
+
+.vision-hero {
+  background-image: url('/images/forest.jpg');
+}
+
+.vision-statement {
+  padding: 100px 9%;
+  text-align: center;
+  background: white;
+}
+
+.vision-symbol {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eaf2e6;
+  color: #39774b;
+}
+
+.vision-statement h2 {
+  max-width: 850px;
+  margin: 0 auto 22px;
+  color: #1b422d;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.35;
+}
+
+.vision-statement p {
+  max-width: 680px;
+  margin: auto;
+  color: #718075;
+  line-height: 1.9;
+}
+
+.vision-goals {
+  padding: 95px 9%;
+  background: #f1f5ed;
+}
+
+.vision-quote {
+  padding: 90px 8%;
+  text-align: center;
+  background: #e7efe2;
+  color: #245437;
+}
+
+.vision-quote > svg {
+  margin-bottom: 20px;
+}
+
+.vision-quote h2 {
+  max-width: 800px;
+  margin: 0 auto 18px;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.4;
+}
+
+.vision-quote p {
+  color: #66816b;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .vision-statement,
+  .vision-goals {
+    padding: 70px 7%;
+  }
+}
+
+/* OBJECTIVES PAGE */
+
+.objectives-hero {
+  background-image: url('/images/forest.jpg');
+}
+
+.objectives-intro {
+  padding: 95px 9%;
+  text-align: center;
+  background: white;
+}
+
+.objectives-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eaf2e6;
+  color: #39774b;
+}
+
+.objectives-intro h2 {
+  max-width: 850px;
+  margin: 0 auto 20px;
+  color: #1b422d;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.35;
+}
+
+.objectives-intro p {
+  max-width: 700px;
+  margin: auto;
+  color: #718075;
+  line-height: 1.9;
+}
+
+.objectives-section {
+  padding: 95px 9%;
+  background: #f1f5ed;
+}
+
+.objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.objective-card {
+  position: relative;
+  padding: 32px 27px;
+  background: white;
+  min-height: 245px;
+  transition: .25s ease;
+}
+
+.objective-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(30,65,40,.1);
+}
+
+.objective-number {
+  color: #9aaa99;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.objective-icon {
+  color: #478052;
+  margin: 23px 0;
+}
+
+.objective-card h3 {
+  color: #244b32;
+  font-size: 18px;
+  margin-bottom: 13px;
+}
+
+.objective-card p {
+  color: #748176;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.objectives-bottom {
+  padding: 85px 20px;
+  text-align: center;
+  background: #1c4b31;
+  color: white;
+}
+
+.objectives-bottom h2 {
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.objectives-bottom p {
+  margin: 15px 0 28px;
+  color: #d5e4d7;
+  line-height: 1.7;
+}
+
+.objectives-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 23px;
+  background: #b9d99f;
+  color: #183d29;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .objectives-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .objectives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .objectives-intro,
+  .objectives-section {
+    padding: 70px 7%;
+  }
+}
+
+/* EVENTS PAGE */
+
+.events-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  background:
+    linear-gradient(90deg, rgba(10, 42, 27, 0.88), rgba(10, 42, 27, 0.35)),
+    url('/images/forest.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.events-hero-content {
+  max-width: 680px;
+}
+
+.events-hero h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  margin: 18px 0;
+  line-height: 1.1;
+}
+
+.events-hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  color: #e5eee7;
+}
+
+.events-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 85px 25px 65px;
+  text-align: center;
+}
+
+.events-intro h2,
+.section-heading h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  color: #17452d;
+  margin: 15px 0;
+}
+
+.events-intro p {
+  color: #657368;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.events-types {
+  background: #f3f7f1;
+  padding: 75px 9%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.events-types-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.event-type-card {
+  background: white;
+  padding: 35px 28px;
+  border-radius: 14px;
+  border: 1px solid #e4ebe2;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-type-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(23, 69, 45, 0.1);
+}
+
+.event-type-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: #e7f1e6;
+  color: #286640;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.event-type-card h3 {
+  color: #17452d;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.event-type-card p {
+  color: #69766c;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.events-updates {
+  padding: 85px 25px;
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+}
+
+.events-updates-icon {
+  color: #34764a;
+  margin-bottom: 20px;
+}
+
+.events-updates h2 {
+  color: #17452d;
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.events-updates p {
+  color: #68766b;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+.text-link {
+  color: #286640;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.events-cta {
+  background: #17452d;
+  color: white;
+  text-align: center;
+  padding: 70px 25px;
+}
+
+.events-cta h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.events-cta p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  line-height: 1.8;
+  color: #dce9df;
+}
+
+@media (max-width: 850px) {
+  .events-types-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .events-hero {
+    min-height: 380px;
+    padding: 65px 7%;
+  }
+
+  .events-types-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .events-intro {
+    padding: 60px 22px;
+  }
+
+  .events-types {
+    padding: 60px 7%;
+  }
+
+  .events-updates h2,
+  .events-cta h2 {
+    font-size: 28px;
+  }
+}
+
