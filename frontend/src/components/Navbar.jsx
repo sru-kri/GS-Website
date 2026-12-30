@@ -1,9 +1,12 @@
-import React from 'react';
+
+import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { Leaf } from 'lucide-react';
+import { Menu, X, Leaf } from 'lucide-react';
 
 function Navbar() {
-  const links = [
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about' },
     { name: 'Events', path: '/events' },
@@ -13,29 +16,48 @@ function Navbar() {
   ];
 
   return (
-    <header className="navbar">
-      <NavLink to="/" className="brand">
-        <Leaf size={27} />
-        <span>GREENSPHERE</span>
+    <header className="gs-navbar">
+      <NavLink to="/" className="gs-brand">
+        <span className="gs-brand-icon">
+          <Leaf size={25} />
+        </span>
+        <span className="gs-brand-text">
+          <strong>GreenSphere</strong>
+          <small>Eco Sustainability Club</small>
+        </span>
       </NavLink>
 
-      <nav className="nav-links">
-        {links.map((link) => (
+      <nav className={`gs-nav-links ${menuOpen ? 'gs-nav-open' : ''}`}>
+        {navLinks.map((link) => (
           <NavLink
             key={link.path}
             to={link.path}
+            end={link.path === '/'}
             className={({ isActive }) =>
-              isActive ? 'nav-link active' : 'nav-link'
+              isActive ? 'gs-nav-link active' : 'gs-nav-link'
             }
+            onClick={() => setMenuOpen(false)}
           >
             {link.name}
           </NavLink>
         ))}
+
+        <NavLink
+          to="/get-involved"
+          className="gs-join-button"
+          onClick={() => setMenuOpen(false)}
+        >
+          Join Us
+        </NavLink>
       </nav>
 
-      <NavLink to="/get-involved" className="join-button">
-        Get Involved
-      </NavLink>
+      <button
+        className="gs-menu-button"
+        onClick={() => setMenuOpen(!menuOpen)}
+        aria-label="Toggle navigation"
+      >
+        {menuOpen ? <X size={25} /> : <Menu size={25} />}
+      </button>
     </header>
   );
 }
