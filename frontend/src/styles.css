@@ -1807,3 +1807,607 @@ a {
   }
 }
 
+/* INITIATIVES PAGE */
+
+.initiatives-hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(10, 42, 27, 0.9), rgba(10, 42, 27, 0.3)),
+    url('/images/forest.jpg') center/cover no-repeat;
+}
+
+.initiatives-hero-content {
+  max-width: 700px;
+}
+
+.initiatives-hero h1 {
+  font-size: clamp(40px, 6vw, 65px);
+  line-height: 1.12;
+  margin: 18px 0;
+}
+
+.initiatives-hero p {
+  color: #e5eee7;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.initiatives-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 85px 25px 70px;
+  text-align: center;
+}
+
+.initiatives-intro h2,
+.initiatives-heading h2 {
+  color: #17452d;
+  font-size: clamp(29px, 4vw, 40px);
+  margin: 15px 0;
+}
+
+.initiatives-intro p,
+.initiatives-heading p {
+  color: #68766b;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.initiatives-list-section {
+  background: #f3f7f1;
+  padding: 75px 8%;
+}
+
+.initiatives-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.initiatives-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.initiative-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #e5ebe3;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.initiative-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(23, 69, 45, 0.12);
+}
+
+.initiative-image {
+  height: 215px;
+  position: relative;
+  overflow: hidden;
+}
+
+.initiative-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.initiative-card:hover .initiative-image img {
+  transform: scale(1.06);
+}
+
+.initiative-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: rgba(23, 69, 45, 0.9);
+  color: white;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.initiative-card-content {
+  padding: 25px;
+}
+
+.initiative-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8f1e7;
+  color: #286640;
+  margin-bottom: 18px;
+}
+
+.initiative-card-content h3 {
+  color: #17452d;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.initiative-card-content p {
+  color: #69766c;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.initiatives-bottom {
+  padding: 80px 25px;
+  text-align: center;
+  background: #17452d;
+  color: white;
+}
+
+.initiatives-bottom h2 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.initiatives-bottom p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #dce9df;
+  line-height: 1.8;
+}
+
+@media (max-width: 950px) {
+  .initiatives-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .initiatives-hero {
+    min-height: 390px;
+    padding: 65px 7%;
+  }
+
+  .initiatives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .initiatives-list-section {
+    padding: 60px 7%;
+  }
+
+  .initiatives-intro {
+    padding: 60px 22px;
+  }
+
+  .initiatives-bottom h2 {
+    font-size: 29px;
+  }
+}
+
+/* GALLERY PAGE */
+
+.gallery-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(10, 42, 27, 0.88), rgba(10, 42, 27, 0.3)),
+    url('/images/forest.jpg') center/cover no-repeat;
+}
+
+.gallery-hero-content {
+  max-width: 680px;
+}
+
+.gallery-hero h1 {
+  font-size: clamp(42px, 6vw, 65px);
+  margin: 18px 0;
+}
+
+.gallery-hero p {
+  color: #e5eee7;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.gallery-intro {
+  max-width: 800px;
+  margin: auto;
+  padding: 75px 25px;
+  text-align: center;
+}
+
+.gallery-intro-icon {
+  color: #34764a;
+  margin-bottom: 18px;
+}
+
+.gallery-intro h2,
+.gallery-heading h2 {
+  color: #17452d;
+  font-size: clamp(29px, 4vw, 40px);
+  margin: 15px 0;
+}
+
+.gallery-intro p,
+.gallery-heading p {
+  color: #68766b;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.gallery-collection {
+  background: #f3f7f1;
+  padding: 75px 8%;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.gallery-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.gallery-card {
+  position: relative;
+  height: 260px;
+  border: none;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #dce8dc;
+  text-align: left;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  color: white;
+  background: linear-gradient(
+    transparent 25%,
+    rgba(8, 30, 19, 0.85)
+  );
+}
+
+.gallery-card-overlay span {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 7px;
+  color: #d4e9d5;
+}
+
+.gallery-card-overlay h3 {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.gallery-lightbox-content {
+  max-width: 850px;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+
+.gallery-lightbox-content img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.gallery-lightbox-content h3 {
+  margin-top: 15px;
+  font-size: 22px;
+}
+
+.gallery-lightbox-content p {
+  margin-top: 7px;
+  color: #c8d8cb;
+}
+
+.gallery-close {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.gallery-bottom {
+  padding: 75px 25px;
+  text-align: center;
+  background: #17452d;
+  color: white;
+}
+
+.gallery-bottom h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.gallery-bottom p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #dce9df;
+  line-height: 1.8;
+}
+
+@media (max-width: 950px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .gallery-hero {
+    min-height: 360px;
+    padding: 60px 7%;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card {
+    height: 280px;
+  }
+
+  .gallery-collection {
+    padding: 60px 7%;
+  }
+
+  .gallery-bottom h2 {
+    font-size: 28px;
+  }
+}
+
+/* EVENT ALBUM GALLERY */
+
+.gallery-albums-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.gallery-album-card {
+  text-decoration: none;
+  color: inherit;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #e4ebe2;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-album-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(23, 69, 45, 0.13);
+}
+
+.gallery-album-cover {
+  height: 235px;
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-album-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-album-card:hover .gallery-album-cover img {
+  transform: scale(1.06);
+}
+
+.gallery-album-count {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: rgba(23, 69, 45, 0.92);
+  color: white;
+  padding: 9px 12px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.gallery-album-info {
+  padding: 23px;
+}
+
+.gallery-album-info span {
+  color: #849087;
+  font-size: 12px;
+}
+
+.gallery-album-info h3 {
+  color: #17452d;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.gallery-album-info p {
+  color: #34764a;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gallery-album-hero {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  padding: 65px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(10, 42, 27, 0.9), rgba(10, 42, 27, 0.4)),
+    url('/images/forest.jpg') center/cover no-repeat;
+}
+
+.gallery-album-hero-content {
+  max-width: 750px;
+}
+
+.gallery-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e0eee2;
+  text-decoration: none;
+  margin-bottom: 35px;
+}
+
+.gallery-album-hero h1 {
+  font-size: clamp(40px, 6vw, 60px);
+  margin: 15px 0;
+}
+
+.gallery-album-hero p {
+  color: #e1ebe3;
+  line-height: 1.8;
+}
+
+.gallery-album-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  color: #e1ebe3;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.gallery-album-photos {
+  padding: 75px 8%;
+  background: #f3f7f1;
+}
+
+.gallery-album-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.gallery-album-heading h2 {
+  color: #17452d;
+  font-size: 35px;
+  margin-top: 15px;
+}
+
+.gallery-photo-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-photo-card {
+  height: 260px;
+  border: none;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #dce8dc;
+}
+
+.gallery-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-photo-card:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-album-footer {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .gallery-albums-grid,
+  .gallery-photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .gallery-albums-grid,
+  .gallery-photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-album-hero {
+    padding: 55px 7%;
+  }
+
+  .gallery-album-photos {
+    padding: 55px 7%;
+  }
+
+  .gallery-photo-card {
+    height: 250px;
+  }
+}
+

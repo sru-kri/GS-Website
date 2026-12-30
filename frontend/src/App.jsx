@@ -15,6 +15,7 @@ import GetInvolved from './pages/GetInvolved';
 import Mission from './pages/Mission';
 import Vision from './pages/Vision';
 import Objectives from './pages/Objectives';
+import GalleryAlbum from './pages/GalleryAlbum';
 
 import AdminLogin from './pages/AdminLogin';
 import AdminDashboard from './pages/AdminDashboard';
@@ -44,6 +45,8 @@ function App() {
           <Route path="/mission" element={<Mission />} />
           <Route path="/vision" element={<Vision />} />
           <Route path="/objectives" element={<Objectives />} />
+          <Route path="/gallery/:albumId" element={<GalleryAlbum />} />
+          <Route path="/gallery" element={<Gallery />} />
         </Route>
 
         <Route path="/admin/login" element={<AdminLogin />} />
