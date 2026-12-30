@@ -12,6 +12,7 @@ import Gallery from './pages/Gallery';
 import Team from './pages/Team';
 import Initiatives from './pages/Initiatives';
 import GetInvolved from './pages/GetInvolved';
+import Mission from './pages/Mission';
 
 import AdminLogin from './pages/AdminLogin';
 import AdminDashboard from './pages/AdminDashboard';
@@ -38,6 +39,7 @@ function App() {
           <Route path="/team" element={<Team />} />
           <Route path="/initiatives" element={<Initiatives />} />
           <Route path="/get-involved" element={<GetInvolved />} />
+          <Route path="/mission" element={<Mission />} />
         </Route>
 
         <Route path="/admin/login" element={<AdminLogin />} />
