@@ -2616,3 +2616,257 @@ a {
   }
 }
 
+/* GET INVOLVED PAGE */
+
+.get-involved-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+.get-involved-hero {
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  padding: 85px 9%;
+  background:
+    linear-gradient(90deg, rgba(9, 39, 25, 0.92), rgba(9, 39, 25, 0.45)),
+    url('/images/forest.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.get-involved-hero-content {
+  max-width: 720px;
+}
+
+.get-involved-hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.get-involved-hero h1 span {
+  color: #b8e4a9;
+}
+
+.get-involved-hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #e1eee4;
+  max-width: 620px;
+  margin-bottom: 30px;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #39764c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.get-involved-hero .section-tag {
+  color: #c8edb9;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 23px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.primary-button {
+  background: #397c4b;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #285f38;
+  transform: translateY(-2px);
+}
+
+.secondary-button {
+  color: #285f38;
+  border: 1px solid #397c4b;
+}
+
+.secondary-button:hover {
+  background: #eaf3e9;
+}
+
+.get-involved-intro {
+  max-width: 850px;
+  margin: auto;
+  padding: 85px 25px 55px;
+  text-align: center;
+}
+
+.get-involved-intro h2,
+.section-heading h2,
+.get-involved-bottom h2 {
+  color: #194b30;
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 15px 0;
+}
+
+.get-involved-intro p,
+.section-heading p,
+.get-involved-bottom p {
+  color: #68766b;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.involvement-section {
+  padding: 45px 9% 90px;
+  background: #f5f8f3;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.involvement-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.involvement-card {
+  background: white;
+  border: 1px solid #e5eee4;
+  border-radius: 13px;
+  padding: 30px 23px;
+  transition: 0.25s ease;
+}
+
+.involvement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(28, 75, 44, 0.09);
+}
+
+.involvement-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf4e8;
+  color: #397c4b;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.involvement-card h3 {
+  color: #204b30;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.involvement-card p {
+  color: #68766b;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.involvement-banner {
+  margin: 75px 9%;
+  padding: 38px 42px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: #eaf3e7;
+  border-radius: 15px;
+}
+
+.involvement-banner-icon {
+  color: #397c4b;
+  flex-shrink: 0;
+}
+
+.involvement-banner h2 {
+  color: #194b30;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.involvement-banner p {
+  color: #68766b;
+  line-height: 1.7;
+}
+
+.get-involved-bottom {
+  text-align: center;
+  padding: 65px 20px 90px;
+}
+
+.get-involved-bottom p {
+  max-width: 620px;
+  margin: 0 auto 25px;
+}
+
+.get-involved-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .involvement-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .get-involved-hero {
+    min-height: 420px;
+    padding: 65px 7%;
+  }
+
+  .get-involved-hero p {
+    font-size: 15px;
+  }
+
+  .get-involved-intro {
+    padding: 65px 22px 35px;
+  }
+
+  .involvement-section {
+    padding: 45px 7% 65px;
+  }
+
+  .involvement-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .involvement-banner {
+    margin: 45px 7%;
+    padding: 28px 23px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .involvement-banner h2 {
+    font-size: 22px;
+  }
+
+  .get-involved-bottom {
+    padding: 45px 20px 65px;
+  }
+}
+
