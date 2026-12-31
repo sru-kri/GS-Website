@@ -10,7 +10,6 @@ import About from './pages/About';
 import Events from './pages/Events';
 import Gallery from './pages/Gallery';
 import Team from './pages/Team';
-import Initiatives from './pages/Initiatives';
 import GetInvolved from './pages/GetInvolved';
 import Mission from './pages/Mission';
 import Vision from './pages/Vision';
@@ -40,7 +39,6 @@ function App() {
           <Route path="/events" element={<Events />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/team" element={<Team />} />
-          <Route path="/initiatives" element={<Initiatives />} />
           <Route path="/get-involved" element={<GetInvolved />} />
           <Route path="/mission" element={<Mission />} />
           <Route path="/vision" element={<Vision />} />

@@ -11,7 +11,6 @@ function Navbar() {
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about' },
     { name: 'Events', path: '/events' },
-    { name: 'Initiatives', path: '/initiatives' },
     { name: 'Gallery', path: '/gallery' },
     { name: 'Our Team', path: '/team' },
   ];

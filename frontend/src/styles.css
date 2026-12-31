@@ -1824,194 +1824,6 @@ a {
   }
 }
 
-/* INITIATIVES PAGE */
-
-.initiatives-hero {
-  min-height: 440px;
-  display: flex;
-  align-items: center;
-  padding: 80px 9%;
-  color: white;
-  background:
-    linear-gradient(90deg, rgba(10, 42, 27, 0.9), rgba(10, 42, 27, 0.3)),
-    url('/images/forest.jpg') center/cover no-repeat;
-}
-
-.initiatives-hero-content {
-  max-width: 700px;
-}
-
-.initiatives-hero h1 {
-  font-size: clamp(40px, 6vw, 65px);
-  line-height: 1.12;
-  margin: 18px 0;
-}
-
-.initiatives-hero p {
-  color: #e5eee7;
-  font-size: 17px;
-  line-height: 1.8;
-  margin-bottom: 28px;
-}
-
-.initiatives-intro {
-  max-width: 850px;
-  margin: auto;
-  padding: 85px 25px 70px;
-  text-align: center;
-}
-
-.initiatives-intro h2,
-.initiatives-heading h2 {
-  color: #17452d;
-  font-size: clamp(29px, 4vw, 40px);
-  margin: 15px 0;
-}
-
-.initiatives-intro p,
-.initiatives-heading p {
-  color: #68766b;
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-.initiatives-list-section {
-  background: #f3f7f1;
-  padding: 75px 8%;
-}
-
-.initiatives-heading {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 45px;
-}
-
-.initiatives-grid {
-  max-width: 1200px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
-}
-
-.initiative-card {
-  background: white;
-  border-radius: 15px;
-  overflow: hidden;
-  border: 1px solid #e5ebe3;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.initiative-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 35px rgba(23, 69, 45, 0.12);
-}
-
-.initiative-image {
-  height: 215px;
-  position: relative;
-  overflow: hidden;
-}
-
-.initiative-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.4s ease;
-}
-
-.initiative-card:hover .initiative-image img {
-  transform: scale(1.06);
-}
-
-.initiative-number {
-  position: absolute;
-  top: 15px;
-  left: 15px;
-  background: rgba(23, 69, 45, 0.9);
-  color: white;
-  padding: 7px 12px;
-  border-radius: 5px;
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.initiative-card-content {
-  padding: 25px;
-}
-
-.initiative-icon {
-  width: 55px;
-  height: 55px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #e8f1e7;
-  color: #286640;
-  margin-bottom: 18px;
-}
-
-.initiative-card-content h3 {
-  color: #17452d;
-  font-size: 19px;
-  margin-bottom: 12px;
-}
-
-.initiative-card-content p {
-  color: #69766c;
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.initiatives-bottom {
-  padding: 80px 25px;
-  text-align: center;
-  background: #17452d;
-  color: white;
-}
-
-.initiatives-bottom h2 {
-  font-size: 36px;
-  margin: 15px 0;
-}
-
-.initiatives-bottom p {
-  max-width: 650px;
-  margin: 0 auto 25px;
-  color: #dce9df;
-  line-height: 1.8;
-}
-
-@media (max-width: 950px) {
-  .initiatives-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .initiatives-hero {
-    min-height: 390px;
-    padding: 65px 7%;
-  }
-
-  .initiatives-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .initiatives-list-section {
-    padding: 60px 7%;
-  }
-
-  .initiatives-intro {
-    padding: 60px 22px;
-  }
-
-  .initiatives-bottom h2 {
-    font-size: 29px;
-  }
-}
-
 /* GALLERY PAGE */
 
 .gallery-hero {
@@ -3824,4 +3636,194 @@ a {
   text-align: center;
   color: #ffffff;
   width: 100%;
+}
+/* Circular Team Member Photographs */
+
+.team-image {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border: 4px solid var(--gs-secondary);
+}
+
+.team-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.team-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--gs-secondary);
+  color: var(--gs-accent);
+}
+/* Fix Team Member Image Spacing and Size */
+
+.team-card {
+  padding-top: 24px;
+}
+
+.team-card .team-image {
+  width: 180px;
+  height: 180px;
+  min-width: 180px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border: 4px solid var(--gs-secondary);
+  box-sizing: border-box;
+}
+
+.team-card .team-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.team-card .team-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--gs-secondary);
+  color: var(--gs-accent);
+}
+/* Swap Team Role and Course Font Sizes */
+
+/* Swap Team Designation and Course Font Sizes */
+
+.team-role {
+  font-size: 22px;
+}
+.team-branch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+}
+/* Team Page Responsive Layout */
+
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 16px;
+  }
+
+  .team-card {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .team-card .team-image {
+    width: 150px;
+    height: 150px;
+    min-width: 150px;
+  }
+}
+/* Get Involved - Opportunity Cards */
+
+.involvement-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background: var(--gs-white);
+  border: 1px solid var(--gs-border);
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.involvement-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gs-accent);
+  box-shadow: var(--gs-shadow);
+}
+
+.involvement-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.involvement-number {
+  color: var(--gs-muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.involvement-card h3 {
+  color: var(--gs-primary);
+  margin-bottom: 12px;
+}
+
+.involvement-card p {
+  color: var(--gs-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.involvement-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--gs-border);
+  color: var(--gs-accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.involvement-card-bottom svg {
+  transition: transform 0.3s ease;
+}
+
+.involvement-card:hover .involvement-card-bottom svg {
+  transform: translateX(5px);
+}
+
+.involvement-banner-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .involvement-card {
+    padding: 22px;
+  }
+
+  .involvement-card-top {
+    margin-bottom: 18px;
+  }
+
+  .get-involved-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
 }
