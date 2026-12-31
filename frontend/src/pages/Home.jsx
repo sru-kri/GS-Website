@@ -48,7 +48,7 @@ function Home() {
 
         <div className="hero-content">
           <span className="hero-tag">
-            <Leaf size={15} /> IGDTUW ECO SUSTAINABILITY CLUB
+            IGDTUW ECO SUSTAINABILITY CLUB
           </span>
 
           <h1>

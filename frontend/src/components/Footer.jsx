@@ -1,5 +1,4 @@
 import React from 'react';
-import { Leaf } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 function Footer() {
@@ -7,7 +6,13 @@ function Footer() {
     <footer className="footer">
       <div className="footer-content">
         <div>
-          <h2><Leaf size={22} /> GREENSPHERE</h2>
+          <h2 className="footer-brand">
+  <img
+    src="/images/greensphere-logo.png"
+    alt="GreenSphere Logo"
+  />
+  <span>GREENSPHERE</span>
+</h2>
           <p>
             Eco-Sustainability Club of IGDTUW.
             Growing awareness, inspiring action and creating a greener future.

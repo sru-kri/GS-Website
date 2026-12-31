@@ -2962,3 +2962,16 @@ a {
 .gs-menu-button {
   color: var(--gs-primary);
 }
+/* Official GreenSphere footer branding */
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
