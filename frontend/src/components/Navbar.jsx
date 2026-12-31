@@ -1,7 +1,8 @@
 
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { Menu, X, Leaf } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -18,12 +19,13 @@ function Navbar() {
   return (
     <header className="gs-navbar">
       <NavLink to="/" className="gs-brand">
-        <span className="gs-brand-icon">
-          <Leaf size={25} />
-        </span>
+        <img
+          src="/images/greensphere-logo.png"
+          alt="GreenSphere Logo"
+          className="gs-brand-logo"
+        />
         <span className="gs-brand-text">
           <strong>GreenSphere</strong>
-          <small>Eco Sustainability Club</small>
         </span>
       </NavLink>
 
