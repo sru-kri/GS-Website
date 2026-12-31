@@ -1,9 +1,10 @@
-
 const galleryAlbums = [
   {
     id: 'installation',
     title: 'Installation',
     date: 'Event date to be added',
+    tenure: 'To be confirmed',
+    isFeatured: true,
     description:
       'Glimpses and memories from the Installation event at GreenSphere.',
     cover:
@@ -18,15 +19,17 @@ const galleryAlbums = [
   {
     id: 'eco-diwali',
     title: 'Eco Diwali',
-    date: 'Event date',
+    date: 'Event date to be added',
+    tenure: 'To be confirmed',
+    isFeatured: false,
     description: 'Memories from our Eco Diwali event.',
     cover: '/images/eco-diwali-cover.jpg',
     photos: [
-    '/images/eco-diwali-1.jpg',
-    '/images/eco-diwali-2.jpg',
-    '/images/eco-diwali-3.jpg'
-  ]
-}
+      '/images/eco-diwali-1.jpg',
+      '/images/eco-diwali-2.jpg',
+      '/images/eco-diwali-3.jpg'
+    ]
+  }
 ];
 
 export default galleryAlbums;
