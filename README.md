@@ -1,59 +1,76 @@
-# GreenSphere – Eco Sustainability Club
+# GreenSphere — Eco Sustainability Club
 
-**Official Website of GreenSphere | IGDTUW**
+**Official Website of GreenSphere | Indira Gandhi Delhi Technical University for Women (IGDTUW)**
 
-GreenSphere is the Eco Sustainability Club of Indira Gandhi Delhi Technical University for Women (IGDTUW), dedicated to promoting environmental awareness, sustainability and responsible environmental practices.
+GreenSphere is the Eco Sustainability Club of Indira Gandhi Delhi Technical University for Women (IGDTUW). The club focuses on promoting environmental awareness, sustainability, and responsible environmental practices.
 
-This repository contains the development of the official GreenSphere website, a centralized digital platform to showcase the society's initiatives, events, activities, achievements and team.
-
----
-
-## Project Overview
-
-The GreenSphere website aims to establish a strong online presence for the society and make its activities accessible to students, faculty members, collaborators and visitors.
-
-The platform will provide information about the society, highlight its sustainability initiatives, document events, showcase its members and encourage students to participate in environmental activities.
-
-It will also feature a secure admin dashboard through which authorized administrators can manage website content without directly modifying the source code.
-
-## Objectives
-
-- Establish an official digital presence for GreenSphere.
-- Showcase environmental initiatives and sustainability activities.
-- Maintain records of upcoming and past events.
-- Display society members and team information.
-- Create a centralized gallery of society activities.
-- Encourage student participation and volunteering.
-- Provide an administrative interface for website content management.
+This repository contains the development of the GreenSphere website — a centralized digital platform to showcase the society, its initiatives, events, activities, gallery, and team.
 
 ---
 
-## Website Features
+## About the Project
 
-The website is planned to include the following sections:
+The GreenSphere website is being developed to establish a strong digital presence for the society and make its activities accessible to students, faculty members, collaborators, and visitors.
 
-| Section | Description |
-|---|---|
-| Home | Introduction, highlights, announcements and latest updates. |
-| About Us | Information about GreenSphere, its activities and domains. |
-| Mission & Vision | Society's mission, vision and objectives. |
-| Events & Activities | Information about upcoming and completed events. |
-| Gallery | Photographs and visual documentation of society activities. |
-| Our Team | Faculty coordinators, office bearers and team members. |
-| Initiatives & Impact | Sustainability campaigns and environmental initiatives. |
-| Get Involved | Opportunities for volunteering and participation. |
-| Admin Dashboard | Secure management of website content. |
+The platform aims to:
 
-### Admin Dashboard
+- Introduce GreenSphere and its purpose.
+- Showcase the club's mission, vision, and objectives.
+- Highlight sustainability initiatives and activities.
+- Maintain a visual record of events through an organized gallery.
+- Display team members across different tenures.
+- Encourage students to participate in environmental activities.
+- Provide an administrative interface for managing website content.
 
-The administrative dashboard is intended to provide authorized administrators with the ability to:
+The project is being developed in stages, beginning with the frontend interface, followed by backend integration and additional interactive features.
 
-- Add, edit and delete events.
-- Manage upcoming and past events.
-- Upload and organize gallery images.
-- Add and update team member information.
-- Manage website announcements and content.
-- View and manage membership or volunteer registrations.
+---
+
+## Website Sections
+
+| Section | Description | Status |
+|---|---|---|
+| Home | Introduction, focus areas, activities, and navigation to important sections. | Implemented |
+| About Us | Introduction to GreenSphere and its work. | Implemented |
+| Mission | Explains the mission and commitments of the club. | Implemented |
+| Vision | Presents the club's long-term vision and goals. | Implemented |
+| Objectives | Highlights the club's key objectives. | Implemented |
+| Events & Activities | Section for showcasing events and activities. | Frontend implemented |
+| Initiatives | Highlights sustainability focus areas and initiatives. | Frontend implemented |
+| Gallery | Event albums, photographs, and individual album pages. | Frontend implemented |
+| Our Team | Displays team members organized by tenure. | Frontend implemented |
+| Get Involved | Introduces volunteering and participation opportunities. | Frontend implemented |
+| Admin Dashboard | Interface for administrative content management. | Backend integration pending |
+
+### Gallery
+
+The Gallery is organized into individual event albums rather than displaying every photograph together.
+
+Current frontend functionality includes:
+
+- Event album cards with cover photographs.
+- Individual pages for each album.
+- Multiple photographs within an album.
+- Image lightbox for viewing photographs.
+- Previous and next photo navigation.
+- Keyboard navigation and closing controls.
+- Search and tenure-based filtering.
+
+### Our Team
+
+The Team section organizes leadership and members according to their respective club tenures.
+
+Current functionality includes:
+
+- Expandable tenure sections.
+- Member cards displaying names and roles.
+- Profile photographs with circular presentation.
+- Academic branch and year information.
+- Newer tenures displayed before older tenures.
+
+### Get Involved
+
+The Get Involved section introduces ways students can contribute to GreenSphere through volunteering, participating in events, sharing ideas, and spreading awareness.
 
 ---
 
@@ -63,10 +80,11 @@ The administrative dashboard is intended to provide authorized administrators wi
 
 | Technology | Purpose |
 |---|---|
-| React.js | Building reusable and interactive user interface components. |
+| React.js | Building reusable and interactive UI components. |
 | Vite | Frontend development server and build tool. |
 | JavaScript | Implementing frontend functionality. |
-| CSS | Styling and responsive layouts. |
+| CSS | Styling, layouts, and responsive design. |
+| React Router | Navigation between website pages. |
 | Lucide React | Icons and visual elements. |
 
 ### Backend
@@ -74,15 +92,15 @@ The administrative dashboard is intended to provide authorized administrators wi
 | Technology | Purpose |
 |---|---|
 | Node.js | JavaScript runtime for backend development. |
-| Express.js | Building the backend server and REST APIs. |
+| Express.js | Backend server and REST API development. |
 | MongoDB | Database for storing website information. |
 | Mongoose | MongoDB object modelling and database operations. |
 
-### Authentication & Security
+### Authentication and Security
 
 | Package | Purpose |
 |---|---|
-| bcryptjs | Secure password hashing. |
+| bcryptjs | Password hashing. |
 | jsonwebtoken | Token-based authentication. |
 | dotenv | Managing environment variables. |
 | cors | Enabling communication between frontend and backend. |
@@ -98,7 +116,7 @@ The administrative dashboard is intended to provide authorized administrators wi
 | Tool | Purpose |
 |---|---|
 | Git | Version control. |
-| GitHub | Repository hosting and team collaboration. |
+| GitHub | Repository hosting and collaboration. |
 | Visual Studio Code | Code editor. |
 | npm | Package and dependency management. |
 | Nodemon | Automatically restarting the backend during development. |
@@ -113,14 +131,33 @@ GS-Website/
 ├── frontend/
 │   ├── public/
 │   │   └── images/
-│   │       ├── events/
-│   │       └── team/
+│   │       ├── team/
+│   │       └── ...
 │   │
 │   ├── src/
-│   │   ├── assets/
 │   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Footer.jsx
+│   │   │
 │   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── About.jsx
+│   │   │   ├── Events.jsx
+│   │   │   ├── Gallery.jsx
+│   │   │   ├── GalleryAlbum.jsx
+│   │   │   ├── Team.jsx
+│   │   │   ├── Initiatives.jsx
+│   │   │   ├── GetInvolved.jsx
+│   │   │   ├── Mission.jsx
+│   │   │   ├── Vision.jsx
+│   │   │   ├── Objectives.jsx
+│   │   │   ├── AdminLogin.jsx
+│   │   │   └── AdminDashboard.jsx
+│   │   │
 │   │   ├── data/
+│   │   │   ├── galleryAlbums.js
+│   │   │   └── teamMembers.js
+│   │   │
 │   │   ├── App.jsx
 │   │   ├── main.jsx
 │   │   └── styles.css
@@ -137,7 +174,6 @@ GS-Website/
 │   ├── middleware/
 │   ├── uploads/
 │   ├── server.js
-│   ├── .env
 │   ├── .env.example
 │   ├── package.json
 │   └── package-lock.json
@@ -146,28 +182,28 @@ GS-Website/
 └── README.md
 ```
 
+*Note: The structure above is an overview of the project. Individual files and folders may evolve as development progresses.*
+
 ---
 
-# Getting Started
+## Getting Started
 
-Follow these instructions to set up and run the project on your local machine.
+Follow these instructions to run the project locally.
 
-## 1. Prerequisites
+### Prerequisites
 
-Before starting, make sure the following software is installed:
+Make sure the following software is installed:
 
-| Software | Recommended Version | Purpose |
-|---|---|---|
-| Node.js | 20 or above | Runs JavaScript and the development tools. |
-| npm | Bundled with Node.js | Installs and manages dependencies. |
-| Git | Latest stable version | Version control and collaboration. |
-| Visual Studio Code | Latest stable version | Code editor. |
-| MongoDB Atlas | Cloud database | Stores website data. |
-| Web Browser | Latest version | Website testing. |
+| Software | Purpose |
+|---|---|
+| Node.js | Runs JavaScript and development tools. |
+| npm | Installs and manages dependencies. |
+| Git | Version control. |
+| Visual Studio Code | Code editor. |
+| Web Browser | Website testing. |
+| MongoDB Atlas | Cloud database for backend integration. |
 
-### Verify Installation
-
-Open the VS Code terminal and run:
+Verify the installations:
 
 ```bash
 node -v
@@ -175,131 +211,58 @@ npm -v
 git --version
 ```
 
-If the commands display version numbers, the installations are successful.
-
-### Software Downloads
-
-- Node.js: https://nodejs.org/
-- Git: https://git-scm.com/
-- Visual Studio Code: https://code.visualstudio.com/
-- MongoDB Atlas: https://www.mongodb.com/cloud/atlas/
-
----
-
-## 2. Clone the Repository
-
-Open a terminal and navigate to the location where you want to save the project.
-
-Run:
+### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-```
-
-Navigate into the project directory:
-
-```bash
+git clone https://github.com/sru-kri/GS-Website.git
 cd GS-Website
 ```
 
-Replace `<repository-url>` with the actual GitHub repository URL.
+### 2. Frontend Setup
 
----
-
-## 3. Frontend Setup
-
-The frontend is built using React and Vite.
-
-### Step 1: Navigate to the frontend folder
+Navigate to the frontend folder:
 
 ```bash
 cd frontend
 ```
 
-### Step 2: Install dependencies
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-**What does this command do?**
-
-The `npm install` command reads the `package.json` file and automatically downloads all the required packages into a folder called `node_modules`.
-
-The frontend dependencies include:
-
-| Package | Purpose |
-|---|---|
-| react | Builds the user interface. |
-| react-dom | Renders React components in the browser. |
-| lucide-react | Provides icons. |
-| vite | Runs the development server and builds the application. |
-| @vitejs/plugin-react | Integrates React with Vite. |
-
-You do not need to install these packages individually. They are installed automatically through `npm install`.
-
-### Step 3: Start the frontend
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Vite will display a local development URL in the terminal, usually:
+Open the local URL displayed in the terminal. The default Vite URL is usually:
 
 ```text
 http://localhost:5173/
 ```
 
-Open the displayed URL in your browser to view the website.
+Keep the terminal running while working on the website.
 
-Keep the terminal running while developing.
+### 3. Backend Setup
 
----
-
-## 4. Backend Setup
-
-The backend is developed using Node.js and Express.js.
-
-### Step 1: Open a new terminal
-
-Keep the frontend terminal running.
-
-Open another terminal in VS Code and navigate to the backend directory:
+Open a second terminal and navigate to the backend folder from the project root:
 
 ```bash
 cd backend
 ```
 
-### Step 2: Install dependencies
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-This command automatically installs all packages listed in `backend/package.json`.
+Create a `.env` file inside the backend folder when configuring the backend environment.
 
-### Step 3: Understand the backend dependencies
-
-| Package | Purpose |
-|---|---|
-| express | Creates the backend server and handles API requests. |
-| mongoose | Connects Node.js with MongoDB and manages database models. |
-| cors | Allows frontend and backend communication. |
-| dotenv | Loads environment variables from the `.env` file. |
-| bcryptjs | Hashes passwords securely. |
-| jsonwebtoken | Creates and verifies authentication tokens. |
-| multer | Handles image and file uploads. |
-| nodemon | Automatically restarts the backend server when code changes are saved. |
-
-**Note:** Nodemon is a development dependency. It is used during development and is not required to run the backend in production.
-
-You do not need to install these packages separately. Running `npm install` installs all dependencies already listed in the backend's `package.json`.
-
-### Step 4: Configure environment variables
-
-Inside the backend folder, create a file named `.env`.
-
-Add the following configuration:
+Example configuration:
 
 ```env
 PORT=5000
@@ -307,38 +270,15 @@ MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Replace the placeholder values with the actual project configuration.
+Replace the placeholder values with the actual configuration.
 
-**Important:**
-
-- Never upload the actual `.env` file to GitHub.
-- Never expose database credentials or secret keys.
-- Use `.env.example` as a reference for the required variable names.
-- Keep the actual credentials private.
-
-### Step 5: Start the backend
-
-Run:
+Start the backend:
 
 ```bash
 npm run dev
 ```
 
-Expected output:
-
-```text
-GreenSphere server running on port 5000
-```
-
-The backend will be available at:
-
-```text
-http://localhost:5000
-```
-
-### Step 6: Verify the backend
-
-Open the following URL in your browser:
+The backend health-check endpoint can be tested at:
 
 ```text
 http://localhost:5000/api/health
@@ -353,37 +293,31 @@ Expected response:
 }
 ```
 
-If this response appears, the backend health-check API is working correctly.
+**Important:** The backend health-check confirms that the server is running. It does not mean that all website pages are already connected to MongoDB or that all content-management features are operational.
 
----
+### 4. MongoDB Configuration
 
-## 5. MongoDB Database Setup
+The project is intended to use MongoDB Atlas for cloud database storage.
 
-MongoDB will be used to store the website's information.
+Basic setup:
 
-The project plans to use MongoDB Atlas, a cloud-hosted MongoDB database service.
-
-### Basic Setup
-
-1. Visit https://www.mongodb.com/cloud/atlas/
+1. Visit https://www.mongodb.com/cloud/atlas/.
 2. Create an account or sign in.
 3. Create a database deployment.
 4. Configure database access credentials.
-5. Configure the network access list to allow your development machine.
+5. Configure network access.
 6. Obtain the MongoDB connection string.
 7. Add the connection string to `MONGODB_URI` in `backend/.env`.
 
-The database connection will become active after MongoDB integration is implemented in the backend.
+MongoDB-backed website functionality will be integrated as backend development progresses.
 
 ---
 
-## 6. Running the Complete Project
+## Running the Complete Project
 
-The frontend and backend run independently, so two terminals are required.
+The frontend and backend run independently.
 
-### Terminal 1 – Frontend
-
-From the project root:
+**Terminal 1 — Frontend**
 
 ```bash
 cd frontend
@@ -391,11 +325,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed by Vite.
-
-### Terminal 2 – Backend
-
-From the project root, open another terminal:
+**Terminal 2 — Backend**
 
 ```bash
 cd backend
@@ -407,127 +337,109 @@ Keep both terminals running during development.
 
 ---
 
-## 7. Useful Development Commands
+## Development Roadmap
 
-| Command | Description |
-|---|---|
-| `npm install` | Installs the dependencies listed in package.json. |
-| `npm run dev` | Starts the development server. |
-| `npm start` | Starts the backend using Node.js directly. |
-| `npm list --depth=0` | Displays installed top-level packages. |
-| `npm run build` | Builds the frontend for production. |
-| `Ctrl + C` | Stops the running development server. |
+The project is being developed in the following stages:
 
----
+### Phase 1 — Frontend Development
 
-## 8. Common Issues and Troubleshooting
+- [x] Initial project structure.
+- [x] React and Vite setup.
+- [x] Navbar and footer.
+- [x] Homepage.
+- [x] About section.
+- [x] Mission, vision, and objectives pages.
+- [x] Events page.
+- [x] Initiatives page.
+- [x] Gallery with individual album pages.
+- [x] Team section with tenure-based organization.
+- [x] Get Involved page.
+- [ ] Final frontend polishing.
+- [ ] Responsive design verification.
+- [ ] Replace temporary photographs with official photographs.
 
-### Issue 1: npm is not recognized
+### Phase 2 — Backend Development
 
-**Reason:** Node.js may not be installed correctly or the terminal may not have refreshed its PATH.
+- [x] Initial backend setup.
+- [x] Express server configuration.
+- [x] Backend health-check API.
+- [ ] MongoDB integration.
+- [ ] Database models and schemas.
+- [ ] API development.
+- [ ] Admin authentication.
+- [ ] Image upload handling.
+- [ ] Admin dashboard integration.
+- [ ] Frontend and backend integration.
 
-**Solution:**
-- Install Node.js.
-- Restart VS Code.
-- Verify the installation using `node -v` and `npm -v`.
+### Phase 3 — Additional Features
 
-### Issue 2: Cannot find module
+- [ ] Eco Quiz.
+- [ ] Sustainability challenges.
+- [ ] Event calendar.
+- [ ] Green Journal.
+- [ ] Environmental impact dashboard.
+- [ ] Additional interactive sustainability features.
 
-**Reason:** Required dependencies may not have been installed.
+### Phase 4 — Testing and Deployment
 
-**Solution:**
-
-Run the following command inside the relevant frontend or backend folder:
-
-```bash
-npm install
-```
-
-### Issue 3: Port already in use
-
-**Reason:** Another application may already be using the required port.
-
-**Solution:**
-- Stop the other process if appropriate.
-- Alternatively, configure the application to use another available port.
-
-### Issue 4: MongoDB connection error
-
-**Reason:** The connection string, credentials or network access configuration may be incorrect.
-
-**Solution:**
-- Verify the MongoDB connection string.
-- Check database access credentials.
-- Verify the Atlas network access list.
-
-### Issue 5: Backend URL is not opening
-
-**Reason:** The backend server may not be running.
-
-**Solution:**
-
-Navigate to the backend directory and execute:
-
-```bash
-npm run dev
-```
-
-Keep the terminal running and retry the URL.
+- [ ] Functional testing.
+- [ ] Responsive testing.
+- [ ] Backend and API testing.
+- [ ] Security checks.
+- [ ] Production deployment.
 
 ---
 
-## 9. Git and Contribution Guidelines
+## Git and Contribution Guidelines
 
-Development is managed through Git and GitHub.
+Development is managed using Git and GitHub.
 
 ### Branching Strategy
 
-- `main` – Stable project version.
-- `feature/*` – New feature development.
-- `fix/*` – Bug fixes.
-- `docs/*` – Documentation changes.
+| Branch | Purpose |
+|---|---|
+| `main` | Stable project version. |
+| `feature/*` | Development of new features. |
+| `fix/*` | Bug fixes. |
+| `docs/*` | Documentation updates. |
 
-### Contribution Rules
+### Contribution Guidelines
 
-1. Always pull the latest changes before starting work.
-2. Create a separate branch for your assigned task.
+1. Pull the latest changes before starting work.
+2. Work on the appropriate feature branch.
 3. Avoid making direct changes to `main`.
 4. Use meaningful commit messages.
-5. Test your changes before pushing.
-6. Push your branch to GitHub.
-7. Create a pull request for merging into `main`.
+5. Test changes before pushing.
+6. Push changes to GitHub.
+7. Create a pull request when changes are ready to be merged.
 
 ### Important Git Practices
 
 - Do not upload `node_modules` to GitHub.
 - Keep `package.json` and `package-lock.json` committed.
 - Never commit `.env` files containing actual credentials.
-- Do not overwrite another contributor's work without coordination.
+- Use `.env.example` to document required environment variables.
+- Coordinate changes with other contributors.
 
 ---
 
-## 10. Project Development Status
+## Useful Commands
 
-- [x] Initial project structure
-- [x] Frontend project initialization
-- [x] Frontend dependencies installed
-- [x] Backend project initialization
-- [x] Backend dependencies installed
-- [x] Express server configuration
-- [x] Backend health-check API
-- [ ] MongoDB integration
-- [ ] Website UI development
-- [ ] Responsive design implementation
-- [ ] Admin authentication
-- [ ] Admin dashboard
-- [ ] Content management APIs
-- [ ] Frontend and backend integration
-- [ ] Testing
-- [ ] Deployment
+| Command | Description |
+|---|---|
+| `npm install` | Installs project dependencies. |
+| `npm run dev` | Starts the development server. |
+| `npm start` | Starts the backend using Node.js directly, if configured. |
+| `npm run build` | Builds the frontend for production. |
+| `npm list --depth=0` | Displays installed top-level packages. |
+| `git status` | Displays the current Git working-tree status. |
+| `git pull` | Retrieves changes from the remote repository. |
+| `git push` | Pushes local commits to the remote repository. |
+| `Ctrl + C` | Stops a running development server. |
 
 ---
 
 ## Organization
 
-**GreenSphere – Eco Sustainability Club**  
+**GreenSphere — Eco Sustainability Club**
 Indira Gandhi Delhi Technical University for Women (IGDTUW)
