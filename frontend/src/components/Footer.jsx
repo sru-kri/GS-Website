@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { Linkedin, Instagram } from 'lucide-react';
 
 function Footer() {
   return (
@@ -38,8 +39,34 @@ function Footer() {
         <p>© {new Date().getFullYear()} GreenSphere | IGDTUW</p>
         <p>Greener Minds. Brighter Futures.</p>
       </div>
+      <div className="footer-socials">
+  <h3>Connect With Us</h3>
+
+  <div className="footer-social-links">
+    <a
+      href="https://www.linkedin.com/company/greenspheree/posts/?viewAsMember=true"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GreenSphere LinkedIn"
+    >
+      <Linkedin size={22} />
+    </a>
+
+    <a
+      href="https://www.instagram.com/greensphere.igdtuw?avpt=cDdyeWg4ZHN1eHly"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GreenSphere Instagram"
+    >
+      <Instagram size={22} />
+    </a>
+  </div>
+</div>
     </footer>
+  
   );
 }
+
+
 
 export default Footer;
