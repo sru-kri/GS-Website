@@ -31,7 +31,6 @@ function Footer() {
         <div>
           <h3>Get Involved</h3>
           <Link to="/get-involved">Join GreenSphere</Link>
-          <Link to="/initiatives">Our Initiatives</Link>
         </div>
       </div>
 

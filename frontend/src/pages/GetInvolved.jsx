@@ -194,15 +194,6 @@ function GetInvolved() {
             Explore Events
             <ArrowRight size={18} />
           </Link>
-
-          <Link
-            to="/initiatives"
-            className="secondary-button"
-          >
-            <HeartHandshake size={18} />
-            Our Initiatives
-          </Link>
-
         </div>
 
       </section>
