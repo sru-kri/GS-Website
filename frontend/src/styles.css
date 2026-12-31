@@ -1,4 +1,21 @@
 
+/* GREENSPHERE — OFFICIAL ECO-TECH THEME */
+
+:root {
+  --gs-primary: #102C36;
+  --gs-accent: #167C80;
+  --gs-background: #F6F7F2;
+  --gs-secondary: #D7ECE8;
+  --gs-highlight: #B7D96C;
+  --gs-text: #26363B;
+
+  --gs-white: #FFFFFF;
+  --gs-muted: #68777A;
+  --gs-border: #DFE8E5;
+
+  --gs-shadow: 0 8px 28px rgba(16, 44, 54, 0.08);
+}
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
 
 * {
@@ -2870,3 +2887,78 @@ a {
   }
 }
 
+.gs-brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.gs-brand-logo {
+  width: 145px;
+  height: 75px;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .gs-brand-logo {
+    width: 115px;
+    height: 60px;
+  }
+}
+.gs-brand-logo {
+  width: 110px;
+  height: 55px;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .gs-brand-logo {
+    width: 95px;
+    height: 48px;
+  }
+}
+.gs-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.gs-brand-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.gs-brand-text strong {
+  font-size: 22px;
+  color: var(--gs-primary);
+  font-weight: 700;
+}
+.gs-brand {
+  color: var(--gs-primary);
+}
+
+.gs-nav-link {
+  color: var(--gs-muted);
+}
+
+.gs-nav-link:hover,
+.gs-nav-link.active {
+  color: var(--gs-accent);
+}
+
+.gs-join-button {
+  background: var(--gs-accent);
+  color: var(--gs-white);
+}
+
+.gs-join-button:hover {
+  background: var(--gs-primary);
+}
+
+.gs-menu-button {
+  color: var(--gs-primary);
+}
